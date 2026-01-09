@@ -1,0 +1,137 @@
+/* Page background (optional) */
+body {
+  background-color: rgb(220, 217, 217);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.parent {
+  max-width: 1200px;          
+  margin: 0 auto;  
+  padding: 15px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 10px;
+}
+
+@media (max-width: 900px) {
+  .parent {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .parent {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+/* CARD */
+.Uicard {
+  width: 280px;
+  height: 320px;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 20px;
+  padding: 18px;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+  border: 1px solid rgb(27, 25, 25);
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* TOP ROW (logo + save button) */
+.imgd {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* LOGO CIRCLE */
+.imgd img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* SAVE BUTTON */
+.imgd button {
+  background-color: #f3f3f3;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* COMPANY NAME + TIME */
+.name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.name h3 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.name p {
+  font-size: 12px;
+  color: gray;
+  margin: 0;
+}
+
+/* JOB TITLE */
+.Uicard h2 {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+/* TAG BUTTONS */
+.button {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+  margin-bottom: 100px;
+}
+
+.button button {
+  background-color: #f1f1f1;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+/* BOTTOM ROW */
+.value {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.value h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+/* APPLY BUTTON */
+.value button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.Uicard p{
+  font-size: 12px;
+  color: gray;
+  margin: 0;
+}
