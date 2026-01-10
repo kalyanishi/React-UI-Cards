@@ -1,4 +1,5 @@
 import React from 'react'
+import {Bookmark} from 'lucide-react'
 
 const Uicard = (parse) => {
   return (
@@ -8,7 +9,7 @@ const Uicard = (parse) => {
       <div className="imgd">
       <img src= {parse.img} alt="" /> 
       
-      <button> Save </button>
+      <button> Save <Bookmark size={18}/> </button>
       </div>
 
       <div className="name">
